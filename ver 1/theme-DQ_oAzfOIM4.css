@@ -1,0 +1,133 @@
+:root {
+    --cover-border-radius: .8rem;
+    --ul-list-style-type: disc;
+}
+body { color-scheme: light dark; }
+@media (prefers-color-scheme: dark) {
+    body:not([data-pinned-theme]) {
+        --dark: initial;
+        --light:  ;
+    }
+}
+@media (prefers-color-scheme: light) {
+    body:not([data-pinned-theme]) {
+        --dark:  ;
+        --light: initial;
+    }
+}
+body[data-pinned-theme="dark"] {
+    color-scheme: dark;
+    --dark: initial;
+    --light:  ;
+}
+body[data-pinned-theme="light"] {
+    color-scheme: light;
+    --dark:  ;
+    --light: initial;
+}
+body {
+    --b-overlay: hsl(0 0% 90% / 0%);
+--b-acc: hsl(0 0% 31.69%);
+--b-acc-80: hsl(0 0% 31.69% / 80%);
+--b-m: hsl(0 0% 52%);
+--b1: hsl(0 0% 90%);
+--b1-90: hsl(0 0% 90% / 90%);
+--b1-80: hsl(0 0% 90% / 80%);
+--b2: hsl(0 0% 76.83%);
+--b2-80: hsl(0 0% 76.83% / 80%);
+--b3: hsl(0 0% 62.06%);
+--f-acc: hsl(0 0% 100%);
+--f-m: hsl(0 0% 28%);
+--f1: hsl(0 0% 0%);
+--f1-focus: var(--fg-3);
+--f1-veil: hsl(0 0% 0% / var(--veil-a));
+--f2: hsl(0 0% 8.6%);
+--f3: hsl(0 0% 28.06%);
+--f3-focus: var(--bg-mg);
+--m: hsl(0 0% 38.86%);
+--m-acc: hsl(0 0% 31.69%);
+--m-acc-80: hsl(0 0% 31.69% / 80%);
+
+}
+@supports (color: oklch(0% 0% 0)) {
+    body {
+        --dark-b-overlay: oklch(10.78% 25.913706% 323 / 0%);
+--dark-b-acc: oklch(33.12% 43.132748% 113);
+--dark-b-acc-80: oklch(33.12% 43.132748% 113 / 80%);
+--dark-b-m: oklch(41% 74.90291% 323);
+--dark-b1: oklch(10.78% 25.913706% 323);
+--dark-b1-90: oklch(10.78% 25.913706% 323 / 90%);
+--dark-b1-80: oklch(10.78% 25.913706% 323 / 80%);
+--dark-b2: oklch(23.779999% 53.000416% 323);
+--dark-b2-80: oklch(23.779999% 53.000416% 323 / 80%);
+--dark-b3: oklch(32% 65.857574% 323);
+--dark-f-acc: oklch(100% 0% 0);
+--dark-f-m: oklch(61% 73.3887% 323);
+--dark-f1: oklch(100% 0% 323);
+--dark-f1-focus: var(--f3);
+--dark-f1-veil: oklch(100% 0% 0 / 4%);
+--dark-f2: oklch(86% 33.210785% 323);
+--dark-f3: oklch(72% 60.100033% 323);
+--dark-f3-focus: var(--f1);
+--dark-m: oklch(50% 78% 323);
+--dark-m-acc: oklch(48.84% 49.966805% 113);
+--dark-m-acc-80: oklch(48.84% 49.966805% 113 / 80%);
+
+        --light-b-overlay: oklch(93.5656% 15.659973% 323 / 0%);
+--light-b-acc: oklch(29.4% 39.889725% 113);
+--light-b-acc-80: oklch(29.4% 39.889725% 113 / 80%);
+--light-b-m: oklch(61.12% 73.288574% 323);
+--light-b1: oklch(93.5656% 15.659973% 323);
+--light-b1-90: oklch(93.5656% 15.659973% 323 / 90%);
+--light-b1-80: oklch(93.5656% 15.659973% 323 / 80%);
+--light-b2: oklch(83.654396% 38.31669% 323);
+--light-b2-80: oklch(83.654396% 38.31669% 323 / 80%);
+--light-b3: oklch(72.24% 59.72346% 323);
+--light-f-acc: oklch(100% 0% 0);
+--light-f-m: oklch(45% 77.039696% 323);
+--light-f1: oklch(0% 0% 323);
+--light-f1-focus: var(--f3);
+--light-f1-veil: oklch(0% 0% 0 / 3.16%);
+--light-f2: oklch(20% 45.847248% 323);
+--light-f3: oklch(40% 74.18241% 323);
+--light-f3-focus: var(--b-m);
+--light-m: oklch(50% 78% 323);
+--light-m-acc: oklch(29.4% 39.889725% 113);
+--light-m-acc-80: oklch(29.4% 39.889725% 113 / 80%);
+
+        --b-overlay: var(--dark, var(--dark-b-overlay)) var(--light, var(--light-b-overlay));
+        --b-acc: var(--dark, var(--dark-b-acc)) var(--light, var(--light-b-acc));
+        --b-acc-80: var(--dark, var(--dark-b-acc-80)) var(--light, var(--light-b-acc-80));
+        --b-m: var(--dark, var(--dark-b-m)) var(--light, var(--light-b-m));
+        --b1: var(--dark, var(--dark-b1)) var(--light, var(--light-b1));
+        --b1-90: var(--dark, var(--dark-b1-90)) var(--light, var(--light-b1-90));
+        --b1-80: var(--dark, var(--dark-b1-80)) var(--light, var(--light-b1-80));
+        --b2: var(--dark, var(--dark-b2)) var(--light, var(--light-b2));
+        --b2-80: var(--dark, var(--dark-b2-80)) var(--light, var(--light-b2-80));
+        --b3: var(--dark, var(--dark-b3)) var(--light, var(--light-b3));
+        --f-acc: var(--dark, var(--dark-f-acc)) var(--light, var(--light-f-acc));
+        --f-m: var(--dark, var(--dark-f-m)) var(--light, var(--light-f-m));
+        --f1: var(--dark, var(--dark-f1)) var(--light, var(--light-f1));
+        --f1-focus: var(--dark, var(--dark-f1-focus)) var(--light, var(--light-f1-focus));
+        --f1-veil: var(--dark, var(--dark-f1-veil)) var(--light, var(--light-f1-veil));
+        --f2: var(--dark, var(--dark-f2)) var(--light, var(--light-f2));
+        --f3: var(--dark, var(--dark-f3)) var(--light, var(--light-f3));
+        --f3-focus: var(--dark, var(--dark-f3-focus)) var(--light, var(--light-f3-focus));
+        --m: var(--dark, var(--dark-m)) var(--light, var(--light-m));
+        --m-acc: var(--dark, var(--dark-m-acc)) var(--light, var(--light-m-acc));
+        --m-acc-80: var(--dark, var(--dark-m-acc-80)) var(--light, var(--light-m-acc-80));
+    }
+}
+
+body, button, input { font-family: serif; }body::before {
+    --b-url: var(--dark, url(background_EqBu9Aude5E.jpg)) var(--light, url(background_EqBu9Aude5E.jpg));
+    background: linear-gradient(var(--b-overlay), var(--b-overlay)), var(--b-url) center / cover;
+    content: '';
+    display: var(--dark, block) var(--light, block);
+    height: 100vh;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    z-index: -1;
+}
